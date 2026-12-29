@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Josefa Marie Pasman</title>
-<meta name="claude:search" content="Personal portfolio website of Josefa Marie Pasman, who works in social media, content, team management and operations. Visitors play two silent Instagram Reels, see a chart of Reel views, read about her services, work samples, experience and tools, three video ad variations, a content calendar, report and checklist, and an FAQ, open her resume, and write her an email. Soft blush pink and berry look with her portrait in a phone and illustrated flowers. Also called a resume site or online CV.">
+<meta name="claude:search" content="Personal portfolio website of Josefa Marie Pasman, who works in social media, content, team management and operations. Visitors play two silent Instagram Reels, see a chart of Reel views, read about her services, work samples, experience and tools, three video ad variations, a content calendar, report and checklist, and an FAQ, open her resume, and send her a message. Soft blush pink and berry look with her portrait in a phone and illustrated flowers. Also called a resume site or online CV.">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Jost:wght@400;500;600&display=swap">
 <style>
 :root{--blush:#f9d2dc;--petal:#fdeef2;--berry:#561236;--ink:#3d0e27;--rose:#d92f62;--white:#fff}
@@ -29,7 +29,7 @@ nav .in{display:flex;align-items:center;justify-content:space-between;gap:16px}
 nav a{display:inline-flex;align-items:center;min-height:44px;text-decoration:none;font-weight:500}
 nav a:hover{color:var(--rose)}
 nav .me{font:600 26px "Cormorant Garamond",Georgia,serif}nav div div{display:flex;gap:clamp(14px,2.5vw,30px)}
-nav .me{white-space:nowrap}@media(max-width:560px){nav .me{font-size:22px}nav .x{display:none}}
+nav .me{white-space:nowrap}@media(max-width:720px){nav .me{font-size:22px}nav .x{display:none}}
 header{background:var(--blush);padding:0 max(5vw,18px);overflow:hidden}
 header .in{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:24px;align-items:center}
 header h1{font-size:clamp(48px,7.2vw,84px)}
@@ -38,7 +38,7 @@ header .t{padding:36px 0 56px}header p{margin:20px 0 28px;font-size:19px;max-wid
 header svg{display:block;width:100%;height:auto;align-self:end}
 @media(max-width:640px){header .in{grid-template-columns:minmax(0,1fr);gap:0}header .t{padding:28px 0 8px}header svg{max-width:400px;margin:auto}}
 </style>
-<nav aria-label="Main"><div class="in"><a class="me" href="#top">Josefa Marie</a><div><a class="x" href="#roles">Roles</a><a class="x" href="#services">Services</a><a href="#work">Work</a><a href="#experience">Experience</a><a class="x" href="#faq">FAQ</a><a href="#contact">Contact</a></div></div></nav>
+<nav aria-label="Main"><div class="in"><a class="me" href="#top">Josefa Marie Pasman</a><div><a class="x" href="#roles">Roles</a><a class="x" href="#services">Services</a><a href="#work">Work</a><a class="x" href="#experience">Experience</a><a class="x" href="#faq">FAQ</a><a href="#contact">Contact</a></div></div></nav>
 <header id="top"><div class="in">
 <div class="t">
 <h1>Josefa Marie Pasman</h1>
@@ -252,7 +252,7 @@ header svg{display:block;width:100%;height:auto;align-self:end}
 <h3>Tools and platforms</h3>
 <ul class="tags"><li>Highfield</li><li>CreatorHero</li><li>Chatspace</li><li>YouTube</li><li>Instagram</li><li>Facebook</li><li>Threads</li></ul>
 <h3>Education</h3>
-<p style="margin:0">Bachelor's degree in Tourism Management, 2016<br>Colegio San Agustin – Bacolod</p></div>
+<p style="margin:0">Bachelor's degree in Tourism Management, 2012–2016<br>Colegio San Agustin – Bacolod</p></div>
 </div></section>
 
 <style>
@@ -272,22 +272,24 @@ footer{background:var(--berry);color:#f3bccb;padding:0 max(5vw,18px) 32px;font-s
 </style>
 <section id="contact" class="band"><div class="in">
 <div class="c2"><div><h2>Let's work together</h2>
-<p>Tell me about your pages, your creators or your chat team. References are available on request.</p>
+<p>Tell me about the role, your pages or your team. References are available on request.</p>
 <a class="mail" id="mail" href="mailto:sefa.pasman10@gmail.com">sefa.pasman10@gmail.com</a>
 <button class="btn" id="copy" type="button" aria-live="polite">Copy email address</button></div>
 <style>
 #contact .c2{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(32px,6vw,80px)}
-#contact .mail{font-size:clamp(26px,3.6vw,38px)}
+#contact .mail{font-size:clamp(26px,3.6vw,38px);font-variant-numeric:lining-nums}#contact .hp{position:absolute;left:-9999px}#contact form .btn:disabled{opacity:.6;cursor:wait}
 #contact form{background:#fff;color:var(--ink);border-radius:22px;padding:clamp(20px,3vw,32px);display:grid;gap:14px}
 #contact label{display:grid;gap:5px;font-weight:500}#contact :is(input,select,textarea){width:100%;min-height:48px;border:2px solid #d98aa3;border-radius:12px;padding:10px 14px;font:16px Jost,sans-serif;color:var(--ink);background:#fff}
 #contact form .btn{background:var(--berry);border-color:var(--berry);color:#fff}#contact form p{margin:0;font-size:15px}
 @media(max-width:700px){#contact .c2{grid-template-columns:minmax(0,1fr)}}
 </style>
 <form id="ask"><label>Your name<input id="f-who" autocomplete="name" required></label>
+<label>Your email<input id="f-mail" type="email" autocomplete="email" required></label>
 <label>What do you need?<select id="f-need"><option>Social media support</option><option>Reels and short videos</option><option>Creator account and chat team</option><option>Social media manager role</option><option>Content manager role</option><option>Team manager role</option><option>Operations manager role</option><option>Something else</option></select></label>
 <label>Message<textarea id="f-msg" rows="4" required></textarea></label>
-<button class="btn" type="submit">Write the email</button>
-<p id="st" role="status">This opens your email app with the message ready to send.</p></form>
+<label class="hp" aria-hidden="true">Website<input id="f-web" tabindex="-1" autocomplete="off"></label>
+<button class="btn" id="go" type="submit">Send message</button>
+<p id="st" role="status"></p></form>
 </div></div></section>
 <footer><div class="in">Josefa Marie Pasman, Philippines</div></footer>
 
@@ -316,18 +318,29 @@ footer{background:var(--berry);color:#f3bccb;padding:0 max(5vw,18px) 32px;font-s
 <h3>Skills</h3>
 <p>Team supervision and coordination, daily operations, social media management, content planning and publishing, creator account management, customer service, AI Reels and short-form video editing, subscriber engagement and retention, performance reporting, creator outreach, workflow monitoring.</p>
 <h3>Tools</h3><p>Highfield, CreatorHero, Chatspace, YouTube, Instagram, Facebook, Threads</p>
-<h3>Education</h3><p>Bachelor's degree in Tourism Management, 2016. Colegio San Agustin – Bacolod</p>
+<h3>Education</h3><p>Bachelor's degree in Tourism Management, 2012–2016. Colegio San Agustin – Bacolod</p>
 <p style="margin-top:14px">References available upon request.</p></div></dialog>
 
 <script>
 {
 const F=i=>document.getElementById(i);
 for(const a of document.querySelectorAll('.ask'))a.addEventListener('click',()=>{F('f-need').value=a.dataset.need;F('f-need').dispatchEvent(new Event('input',{bubbles:true}))});
+// Paste the Apps Script web app link (it ends in /exec) between the quotes
+const SCRIPT_URL='https://script.google.com/macros/s/AKfycbxH2eYDPaTymreGN3oJ16iBMg-zxTVrW6JUAQ_LncS-aGeUMaz2UTHwcYjRaXwKA8FBAQ/exec';
+const gmail=(who,mail,need,msg)=>'https://mail.google.com/mail/?view=cm&fs=1&to='+encodeURIComponent(m.textContent)+'&su='+encodeURIComponent(need+' from '+who)+'&body='+encodeURIComponent(msg+'\n\n'+who+'\n'+mail);
+if(!SCRIPT_URL){F('go').textContent='Continue in Gmail';F('st').textContent='This opens Gmail with your message filled in.'}
 F('ask').addEventListener('submit',async e=>{e.preventDefault();
-  const body=F('f-msg').value+'\n\n'+F('f-who').value;
-  try{await navigator.clipboard.writeText(body);F('st').textContent='Your message is copied too. If no email app opened, paste it into an email to '+m.textContent+'.'}
-  catch{F('st').textContent='If no email app opened, please email '+m.textContent+' directly.'}
-  const l=document.createElement('a');l.href='mailto:'+m.textContent+'?subject='+encodeURIComponent(F('f-need').value)+'&body='+encodeURIComponent(body);l.click();
+  const d={name:F('f-who').value.trim(),email:F('f-mail').value.trim(),need:F('f-need').value,message:F('f-msg').value.trim(),website:F('f-web').value},st=F('st'),go=F('go');
+  const link=gmail(d.name,d.email,d.need,d.message);
+  const other=t=>{st.textContent=t+' ';const a=document.createElement('a');a.href=link;a.target='_blank';a.rel='noopener';a.textContent='Open it in Gmail';st.append(a)};
+  if(!SCRIPT_URL){const a=document.createElement('a');a.href=link;a.target='_blank';a.rel='noopener';a.click();other('If Gmail did not open:');return}
+  go.disabled=true;st.textContent='Sending…';
+  try{
+    const q=await fetch(SCRIPT_URL,{method:'POST',body:JSON.stringify(d)}),j=await q.json();
+    if(!j.ok)throw 0;
+    e.target.reset();st.textContent='Thank you! Your message was sent. I’ll reply by email.';
+  }catch{other('Sorry, that did not send. Your message is still here.')}
+  go.disabled=false;
 });
 const cv=document.getElementById('cv');
 for(const o of document.querySelectorAll('.cvo'))o.addEventListener('click',()=>{cv.showModal();cv.scrollTop=0});
